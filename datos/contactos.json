@@ -3,7 +3,7 @@
   "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1 (dirección y teléfono de la comisaría) + webs oficiales policia.es / sede.policia.gob.es / denuncias.policia.es",
   "verificado": "2026-12-10",
   "nota": "Comprueba cada dato en la fuente antes de usarlo. Los nombres personales no se publican en las fuentes consultadas: las «personas de referencia» se identifican por su cargo. Generado desde contactos.csv con herramientas/generar-json.py",
-  "total": 28,
+  "total": 31,
   "contactos": [
     {
       "id": "S01",
@@ -15,7 +15,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Dirección y teléfono según el listado oficial de dependencias de la Policía Nacional (sede electrónica, dependencias tipo 1), consultado el 2026-12-10. La Pola Siero es la capital del concejo de Siero (Asturias), también citada como Pola de Siero. Verifica el horario y los trámites en la sede oficial antes de acudir",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S02",
@@ -27,7 +29,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Atención presencial en la comisaría. Para algunos hechos también puedes usar la Oficina Virtual de Denuncias. Ante una urgencia llama al 112 o al 091",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S03",
@@ -39,7 +43,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "La expedición y renovación de DNI y pasaporte requieren cita previa en la sede electrónica. Sin teléfono específico de esta oficina publicado en el listado oficial consultado: confirma la disponibilidad y pide cita, y contacta con la comisaría a través de su centralita",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S04",
@@ -51,7 +57,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Sin teléfono específico de extranjería publicado en el listado oficial consultado para esta dependencia: la atención se canaliza a través de la comisaría (centralita) y de la sede electrónica. Comprueba citas y requisitos en la sede oficial antes de acudir",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S05",
@@ -63,7 +71,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Sin línea directa local publicada en las fuentes consultadas: contacta con la comisaría en horario de oficina y con el 091/112 ante una urgencia",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S06",
@@ -75,7 +85,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Sin línea directa local publicada en las fuentes consultadas: la atención se canaliza a través de la comisaría o del 091",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S07",
@@ -87,7 +99,9 @@
       "direccion": "Web: https://denuncias.policia.es/",
       "horario": "",
       "notas": "No todos los hechos son denunciables por internet (por ejemplo, si hay violencia o intimidación acude presencialmente o llama al 091/112). Consulta las advertencias en la propia web",
-      "fuente": "https://denuncias.policia.es/"
+      "fuente": "https://denuncias.policia.es/",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S08",
@@ -99,7 +113,9 @@
       "direccion": "Desde cualquier teléfono en España",
       "horario": "",
       "notas": "Número corto nacional de la Policía Nacional. En una emergencia inmediata también puedes llamar al 112",
-      "fuente": "https://www.policia.es/"
+      "fuente": "https://www.policia.es/",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S09",
@@ -111,7 +127,9 @@
       "direccion": "En toda España",
       "horario": "",
       "notas": "Para emergencias que requieran policía, bomberos o servicios sanitarios urgentes",
-      "fuente": "https://administracion.gob.es/"
+      "fuente": "https://administracion.gob.es/",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S10",
@@ -123,7 +141,9 @@
       "direccion": "Web: https://sede.policia.gob.es/portalCiudadano/_es/index.php",
       "horario": "",
       "notas": "Trámites, verificación de documentos y localizador de dependencias. Comprueba cada trámite en la sede",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S11",
@@ -135,7 +155,9 @@
       "direccion": "Web: https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador.php",
       "horario": "",
       "notas": "Busca la dependencia de Policía Nacional de La Pola Siero en el mapa y la ficha oficial de dependencias",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador.php"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador.php",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S12",
@@ -147,7 +169,9 @@
       "direccion": "Web: https://www.policia.es/",
       "horario": "",
       "notas": "Información institucional, trámites (DNI, pasaporte, extranjería), denuncias y consejos de seguridad ciudadana",
-      "fuente": "https://www.policia.es/"
+      "fuente": "https://www.policia.es/",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S13",
@@ -159,7 +183,9 @@
       "direccion": "Pedir y consultar cita desde la sede electrónica de la Policía Nacional",
       "horario": "",
       "notas": "La cita previa es necesaria para expedir o renovar DNI y pasaporte. Sigue las instrucciones de foto, documentación y autorizaciones en la sede",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S14",
@@ -171,7 +197,9 @@
       "direccion": "En toda España",
       "horario": "",
       "notas": "Teléfono general de información de la Administración (060). No es un número de la comisaría de La Pola Siero",
-      "fuente": "https://administracion.gob.es/"
+      "fuente": "https://administracion.gob.es/",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S15",
@@ -183,7 +211,9 @@
       "direccion": "",
       "horario": "",
       "notas": "Servicio nacional de información y asesoramiento. No es un teléfono de la comisaría de La Pola Siero. En peligro inmediato llama al 112 o al 091",
-      "fuente": "https://www.policia.es/"
+      "fuente": "https://www.policia.es/",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S16",
@@ -195,7 +225,9 @@
       "direccion": "Web: https://sede.policia.gob.es/portalCiudadano/_es/index.php",
       "horario": "",
       "notas": "Consulta formularios, citas y requisitos en la sede electrónica antes de llamar a la comisaría (S01)",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S17",
@@ -207,7 +239,9 @@
       "direccion": "Web: https://sede.policia.gob.es/portalCiudadano/_es/index.php",
       "horario": "",
       "notas": "Canal en línea de la sede electrónica para quejas, reclamaciones o sugerencias sobre unidades de la Policía Nacional",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S18",
@@ -219,7 +253,9 @@
       "direccion": "Web: https://sede.policia.gob.es/portalCiudadano/_es/index.php",
       "horario": "",
       "notas": "Verifica la integridad y autenticidad de documentos con código seguro de verificación (CSV) en la sede",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S19",
@@ -231,7 +267,9 @@
       "direccion": "Web: https://sede.policia.gob.es/portalCiudadano/_es/index.php",
       "horario": "",
       "notas": "Información y trámite de permiso de viaje para menores en la sede electrónica. No es un servicio exclusivo de La Pola Siero",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S20",
@@ -243,7 +281,9 @@
       "direccion": "Web: https://sede.policia.gob.es/portalCiudadano/_es/index.php",
       "horario": "",
       "notas": "Información sobre cartas de invitación en la sede electrónica. Sin teléfono específico local publicado en las fuentes consultadas: confirma requisitos y cita a través de la comisaría (S01)",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/index.php",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P01",
@@ -255,7 +295,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Persona de referencia por su cargo. Nombre personal no publicado en las fuentes consultadas (2026-12-10): no se inventa ninguno. Dirígete a la jefatura a través de Atención al Ciudadano",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P02",
@@ -267,7 +309,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Referencia por cargo para denuncias y atención presencial. Nombre personal no publicado en las fuentes consultadas",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P03",
@@ -279,7 +323,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Referencia operativa por cargo, sin nombre publicado. Ante una urgencia usa el 091 (o el 112), no este teléfono de oficina",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P04",
@@ -291,7 +337,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Referencia por cargo para asuntos de investigación, canalizada por la comisaría. Nombre personal no publicado en las fuentes consultadas",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P05",
@@ -303,7 +351,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Referencia por cargo de la oficina de documentación. Sin línea directa local ni nombre personal publicados en las fuentes consultadas: pide cita previa en la sede electrónica",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P06",
@@ -315,7 +365,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Referencia por cargo para asuntos de extranjería canalizada por la comisaría. Sin línea directa local ni nombre personal publicados en las fuentes consultadas",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P07",
@@ -327,7 +379,9 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias) (derivación desde la comisaría)",
       "horario": "",
       "notas": "Referencia por cargo para violencia de género/doméstica y menores: la comisaría deriva a las unidades especializadas que correspondan. En peligro inmediato llama al 112 o al 091. Nombre personal no publicado en las fuentes consultadas",
-      "fuente": "https://www.policia.es/"
+      "fuente": "https://www.policia.es/",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P08",
@@ -339,7 +393,51 @@
       "direccion": "C/ Maestros Martín Galache s/n|33510 La Pola Siero (Asturias)",
       "horario": "",
       "notas": "Referencia operativa por cargo para la atención general a través de la centralita. Nombre personal no publicado en las fuentes consultadas",
-      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1"
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
+    },
+    {
+      "id": "S21",
+      "tipo": "servicio",
+      "nombre": "Citas seguridadprivada",
+      "cargo_area": "Contacto (identificado desde enviados.json)",
+      "telefono": "",
+      "email": "citas.seguridadprivada@policia.es",
+      "direccion": "",
+      "horario": "",
+      "notas": "Correo localizado en sc_env_can (open)/enviados.json el 2026-12-13 (empresa: Seguridad Privada; dominio de origen: sede.policia.gob.es; envio: 2026-10-12T08:04:48.715065). Titularidad inferida del localpart/dominio: confirmar en la fuente oficial antes de usarlo. Posible persona de referencia segun el localpart.",
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "importado_enviados;ok_mx"
+    },
+    {
+      "id": "S22",
+      "tipo": "servicio",
+      "nombre": "ftspuso",
+      "cargo_area": "Contacto (identificado desde enviados.json)",
+      "telefono": "",
+      "email": "redazul@policia.es",
+      "direccion": "",
+      "horario": "",
+      "notas": "Correo localizado en sc_env_can (open)/enviados.json el 2026-12-13 (empresa: ftspuso; dominio de origen: ftspuso.es; envio: 2026-11-08T15:23:53.440546). Titularidad inferida del localpart/dominio: confirmar en la fuente oficial antes de usarlo.",
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "importado_enviados;ok_mx"
+    },
+    {
+      "id": "S23",
+      "tipo": "servicio",
+      "nombre": "Ucsp personal",
+      "cargo_area": "Contacto (identificado desde enviados.json)",
+      "telefono": "",
+      "email": "ucsp.personal2@policia.es",
+      "direccion": "",
+      "horario": "",
+      "notas": "Correo localizado en sc_env_can (open)/enviados.json el 2026-12-13 (empresa: ftspuso; dominio de origen: ftspuso.es; envio: 2026-11-08T15:23:40.522816). Titularidad inferida del localpart/dominio: confirmar en la fuente oficial antes de usarlo. Posible persona de referencia segun el localpart.",
+      "fuente": "https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador_accesible_servicios.php?tipod=1",
+      "linkedin": "",
+      "email_verificacion": "importado_enviados;ok_mx"
     }
   ]
 }
